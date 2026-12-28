@@ -1,0 +1,28 @@
+Demo diet record 1
+101
+2026-01-01
+
+Demo diet record 2
+102
+2026-01-02
+
+Demo diet record 3
+103
+2026-01-03
+
+Demo diet record 4
+104
+2026-01-04
+
+Demo diet record 5
+105
+2026-01-05
+
+Demo diet record 6
+106
+2026-01-06
+
+Demo diet record 7
+107
+2026-01-07
+

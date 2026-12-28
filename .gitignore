@@ -1,0 +1,13 @@
+# Build outputs and local data
+/fitness-plan-manager
+/test_*
+/playlist-early
+*.o
+*.exe
+*.dSYM/
+.vs/
+.vscode/
+.DS_Store
+/dietPlans.txt
+/exercisePlans.txt
+/*.out.txt

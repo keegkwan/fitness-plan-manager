@@ -1,0 +1,28 @@
+Demo exercise record 1
+101
+2026-01-01
+
+Demo exercise record 2
+102
+2026-01-02
+
+Demo exercise record 3
+103
+2026-01-03
+
+Demo exercise record 4
+104
+2026-01-04
+
+Demo exercise record 5
+105
+2026-01-05
+
+Demo exercise record 6
+106
+2026-01-06
+
+Demo exercise record 7
+107
+2026-01-07
+
